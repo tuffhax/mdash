@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Martian Habitat Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>🪐 Martian Habitat Dashboard</h1>
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#crew">Crew</a>
+            <a href="#terminal">Terminal</a>
+            <a href="#dlta">DLTA Uplink</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="dashboard">
+            <h2>Life Support Systems</h2>
+            <div class="charts">
+                <div class="chart-container">
+                    <canvas id="oxygenChart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <canvas id="temperatureChart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <canvas id="foodChart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <canvas id="powerChart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <canvas id="sleepChart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <canvas id="wellnessChart"></canvas>
+                </div>
+            </div>
+            <div id="alerts">
+                <h3>Active Alerts</h3>
+                <ul id="alertList"></ul>
+            </div>
+            <div id="bayOccupancy">
+                <h3>Bay Occupancy</h3>
+                <div class="bays">
+                    <div class="bay" data-bay="1">Bay 1</div>
+                    <div class="bay" data-bay="2">Bay 2</div>
+                    <div class="bay" data-bay="3">Bay 3</div>
+                    <div class="bay" data-bay="4">Bay 4</div>
+                    <div class="bay" data-bay="5">Bay 5</div>
+                    <div class="bay" data-bay="6">Bay 6</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="crew">
+            <h2>Crew Profiles</h2>
+            <div id="crewList"></div>
+        </section>
+
+        <section id="terminal">
+            <h2>Command Terminal</h2>
+            <div id="terminalOutput"></div>
+            <input type="text" id="terminalInput" placeholder="Enter command...">
+        </section>
+
+        <section id="DLTA">
+            <h2>DLTA Ship67 Uplink</h2>
+            <div id="ariaChat"></div>
+            <input type="text" id="dltaInput" placeholder="Message DLTA...">
+            <button id="sendDlta">Send</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="aria-uplink.js"></script>
+</body>
+</html>
